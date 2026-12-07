@@ -345,7 +345,10 @@ $('shareScreenBtn').addEventListener('click', async () => {
 
       // Show our own screen share in the local tile too
       const localTile = document.getElementById(`tile-${selfId}`);
-      if (localTile) localTile.querySelector('video').srcObject = screenStream;
+      if (localTile){
+        localTile.querySelector('video').srcObject = screenStream;
+        localTile.classList.add('sharing');
+      }
 
       btn.classList.add('active');
       screenTrack.onended = () => stopScreenShare();
@@ -369,7 +372,10 @@ function stopScreenShare() {
   });
 
   const localTile = document.getElementById(`tile-${selfId}`);
-  if (localTile && localStream) localTile.querySelector('video').srcObject = localStream;
+  if (localTile && localStream){
+    localTile.querySelector('video').srcObject = localStream;
+    localTile.classList.remove('sharing');
+  }
 
   $('shareScreenBtn').classList.remove('active');
 }
