@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Huddle — free video rooms</title>
+<title>Huddle – free video call rooms</title>
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -15,17 +15,17 @@
         <span class="brand-dot"></span>
         <h1>Huddle</h1>
       </div>
-      <p class="tagline">Peer-to-peer video calls. No signups, no servers to pay for, no limits.</p>
+      <p class="tagline">Free Video Calls. No Signups. No Limits. (except your hardware :P)</p>
 
       <label class="field">
         <span>Your name</span>
-        <input id="nameInput" type="text" placeholder="e.g. Priya" maxlength="30" autocomplete="off" />
+        <input id="nameInput" type="text" placeholder="e.g. Shri Narendrabhai Damodardas Modi" maxlength="30" autocomplete="off" />
       </label>
 
       <label class="field">
         <span>Room code</span>
         <div class="room-row">
-          <input id="roomInput" type="text" placeholder="e.g. tuesday-standup" maxlength="40" autocomplete="off" />
+          <input id="roomInput" type="text" placeholder="e.g. Dont-Really-Wanna-Talk-To-You" maxlength="40" autocomplete="off" />
           <button id="generateRoomBtn" type="button" title="Generate a random room code">🎲</button>
         </div>
       </label>
@@ -62,12 +62,12 @@
 
       <aside id="chatPanel" class="chat-panel">
         <div class="chat-header">
-          <span>In-room chat</span>
+          <span>Chat</span>
           <button id="closeChatBtn" class="icon-btn" type="button">✕</button>
         </div>
         <div id="chatMessages" class="chat-messages"></div>
         <form id="chatForm" class="chat-form">
-          <input id="chatInput" type="text" placeholder="Message everyone…" autocomplete="off" maxlength="2000" />
+          <input id="chatInput" type="text" placeholder="Message…" autocomplete="off" maxlength="2000" />
           <button type="submit">Send</button>
         </form>
       </aside>
