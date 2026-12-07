@@ -277,6 +277,11 @@ html, body {
   transform: scaleX(-1);
 }
 
+.video-tile.local.sharing video {
+  transform: none;
+  object-fit: contain;
+}
+
 .video-tile .name-tag {
   position: absolute;
   left: 10px;
